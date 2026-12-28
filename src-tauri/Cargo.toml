@@ -1,0 +1,24 @@
+[package]
+name = "oscilloscope_analyzer"
+version = "0.1.0"
+description = "Typed Tauri rewrite of the oscilloscope analyzer"
+edition = "2021"
+
+[package.metadata]
+
+[lib]
+name = "oscilloscope_analyzer_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.0", features = [] }
+
+[dependencies]
+csv = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2.0", features = [] }
+tauri-plugin-dialog = "2.0"
+tauri-plugin-fs = "2.0"
+tauri-plugin-store = "2.0"
+thiserror = "2"

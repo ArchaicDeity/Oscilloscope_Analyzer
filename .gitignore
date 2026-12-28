@@ -1,0 +1,10 @@
+/docs/
+/unpacked_oscilloscope_appV5/
+/extractor_run.log
+
+/node_modules/
+/dist/
+/src-tauri/target/
+/UI/
+/oscilloscope_appV5.exe
+/Test Files-20260329T122237Z-1-001.zip
